@@ -1,0 +1,57 @@
+body { margin: 0; font-family: Arial; background: #f5f6ff; }
+
+.header {
+  background: #1f4fff;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.main { padding: 20px; }
+
+.grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.1);
+}
+
+.item, .item-row { 
+  display: flex;
+  justify-content: space-between; 
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.list { padding: 0; list-style: none; }
+
+button {
+  padding: 6px 10px;
+  border: none;
+  background: #1f4fff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.clear { background: #ff4343; }
+
+.delete { background: #ff2f2f; }
+
+.empty { padding: 20px; text-align: center; color: #777; }
+
+.todo-input { display: flex; gap: 10px; }
+.todo-input input { flex: 1; padding: 8px; border-radius: 6px; border: 1px solid #ddd; }
